@@ -1,0 +1,4 @@
+Check-In = MINIFS(...)
+Check-Out = MAXIFS(...)
+Hours = Checkout - Checkin
+Salary = IF(...)
